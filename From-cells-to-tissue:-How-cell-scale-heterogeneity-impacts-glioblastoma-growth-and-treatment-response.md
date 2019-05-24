@@ -12,5 +12,6 @@ We asked several questions that we used the model to answer:
 
 Together our results emphasize the need to understand the underlying phenotypes and tumor heterogeneity in designing therapeutic regimens. See the sidebar to access the preprint, code, and results on our interactive website ->
 
-![Image Alt](https://github.com/MathOnco/multiscaleGBM/raw/master/cover.png)
+![Image Alt](https://github.com/MathOnco/multiscaleGBM/cover.png)
+
 
